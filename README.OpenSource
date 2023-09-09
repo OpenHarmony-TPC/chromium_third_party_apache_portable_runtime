@@ -1,10 +1,10 @@
 [
     {
         "Name": "chromium_third_party_apache_portable_runtime",                   # 上游开源软件名全称
-        "License":"XConsortiumLicense","GPLStyleLicense-with-Libtool-exception","Khronos License","FSFULLR|GPLStyleLicense-with-Libtool-exception" ,"zlib-acknowledgement","GPLStyleLicense",         # 上游开源软件中包含的许可证信息
+        "License":"XConsortiumLicense","GPLStyleLicense-with-Libtool-exception","Public Domain","FSFULLR|GPLStyleLicense-with-Libtool-exception" ,"zlib-acknowledgement","GPLStyleLicense",         # 上游开源软件中包含的许可证信息
         "License File": "LICENSE",     # 许可证所在文件路径
         "Version Number": "c3f11fcd86b42922834cae91103cf068246c6bb6",
         "Upstream URL": "https://chromium.googlesource.com/external/apache-portable-runtime.git@c3f11fcd86b42922834cae91103cf068246c6bb6",   # 上游软件包发布地址
-        "Description": "第三方软件vulkan-deps/glslang"           # 开源软件功能描述
+        "Description": "可移植运行库"           # 开源软件功能描述
     }
 ]
