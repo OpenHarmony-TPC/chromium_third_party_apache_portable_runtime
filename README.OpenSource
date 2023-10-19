@@ -7,41 +7,5 @@
         "Owner": "liujixin@huawei.com",
         "Upstream URL": "https://chromium.googlesource.com/external/apache-portable-runtime.git@c3f11fcd86b42922834cae91103cf068246c6bb6",
         "Description": "可移植运行库"
-    },
-    {
-        "Name": "apache-portable-runtime",
-        "License":"BSD-4-Clause-UC",
-        "License File": "LICENSE",
-        "Version Number": "c3f11fcd86b42922834cae91103cf068246c6bb6",
-        "Owner": "liujixin@huawei.com",
-        "Upstream URL": "https://chromium.googlesource.com/external/apache-portable-runtime.git@c3f11fcd86b42922834cae91103cf068246c6bb6",
-        "Description": "可移植运行库"
-    },
-    {
-        "Name": "apache-portable-runtime",
-        "License":"ISC",
-        "License File": "LICENSE",
-        "Version Number": "c3f11fcd86b42922834cae91103cf068246c6bb6",
-        "Owner": "liujixin@huawei.com",
-        "Upstream URL": "https://chromium.googlesource.com/external/apache-portable-runtime.git@c3f11fcd86b42922834cae91103cf068246c6bb6",
-        "Description": "可移植运行库"
-    },
-    {
-        "Name": "apache-portable-runtime",
-        "License":"Zlib",
-        "License File": "LICENSE",
-        "Version Number": "c3f11fcd86b42922834cae91103cf068246c6bb6",
-        "Owner": "liujixin@huawei.com",
-        "Upstream URL": "https://chromium.googlesource.com/external/apache-portable-runtime.git@c3f11fcd86b42922834cae91103cf068246c6bb6",
-        "Description": "可移植运行库"
-    },
-    {
-        "Name": "apache-portable-runtime",
-        "License":"BSD-4-Clause",
-        "License File": "LICENSE",
-        "Version Number": "c3f11fcd86b42922834cae91103cf068246c6bb6",
-        "Owner": "liujixin@huawei.com",
-        "Upstream URL": "https://chromium.googlesource.com/external/apache-portable-runtime.git@c3f11fcd86b42922834cae91103cf068246c6bb6",
-        "Description": "可移植运行库"
     }
 ]
