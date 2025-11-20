@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "apache-portable-runtime",
+        "License":"Apache-2.0",
+        "License File": "LICENSE",
+        "Version Number": "c3f11fcd86b42922834cae91103cf068246c6bb6",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/apache-portable-runtime.git@c3f11fcd86b42922834cae91103cf068246c6bb6",
+        "Description": "可移植运行库"
+    }
+]
